@@ -1,0 +1,16 @@
+cloudflare.config.ts
+package.json
+package-lock.json
+README.md
+node_modules
+.cloudflare
+.git
+.gitignore
+.dev.vars
+.env
+.env.*
+secrets.*
+*.pem
+*.key
+*.p12
+.DS_Store
